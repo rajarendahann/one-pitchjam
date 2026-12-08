@@ -1,0 +1,4 @@
+Name: Chrono Caster
+Hook: You cast spells by typing backwards against the clock, turning frantic keyboard inputs into explosive combat.
+Core loop: Type backwards-spelled incantations to blast advancing wave mobs within thirty seconds.
+Why replay: Procedurally generated rune lexicons and chaotic mutation modifiers ensure every run is uniquely challenging.
